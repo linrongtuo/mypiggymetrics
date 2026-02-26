@@ -30,6 +30,11 @@
 				<type>pom</type>
 				<scope>import</scope>
 			</dependency>
+			<dependency>
+				<groupId>org.aspectj</groupId>
+				<artifactId>aspectjweaver</artifactId>
+				<version>1.8.14</version>  <!-- 替换为你想升级的版本，如 1.8.14/1.9.7/1.9.20 -->
+			</dependency>
 		</dependencies>
 	</dependencyManagement>
 	
